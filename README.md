@@ -194,9 +194,15 @@ ollama pull EEVE-Korean-10.8B
 pip install ollama
 ```
 
-### 2️⃣ 게임 실행
+
+### 2️⃣ 노트북에서 실행 (.ipynb)
+
+> 📌 이 게임은 Jupyter/Colab 노트북에서 실행합니다.
+
+**(필요 시) Ollama 서버 실행 셀**
 ```bash
-python game.py
+!ollama serve &
+
 ```
 
 ### 3️⃣ 종료
